@@ -1,2 +1,1 @@
-demo
-push 2
+demo 2
